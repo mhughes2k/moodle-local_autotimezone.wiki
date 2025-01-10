@@ -10,3 +10,5 @@ The easiest way to test the location change is via your web browser's "sensors" 
 ![image](https://github.com/user-attachments/assets/be1d625c-02cc-41f4-be66-373dc51e5c95)
 
 4. Set a location and refresh the page, and the Update Timezone prompt should appear:
+
+![image](https://github.com/user-attachments/assets/d0303803-3f42-4c5f-8b6d-69c071717ff2)
